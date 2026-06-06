@@ -1,0 +1,22 @@
+import torch
+
+DEVICE = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+SEED = 0
+EPOCHS = 4
+ITERS = 40
+
+STEP_SIZE = 1e-3
+BATCH_SIZE = 256
+WEIGHT_DECAY=1e-4
+
+GAMES = 60
+EXPLORATION_MOVES = 10
+SIMS = 160
+BUFFER_LEN = 20000
+
+DIRICHLET_ALPHA = 1.0
+DIRICHLET_EPSILON = 0.25
+C_PUCT = 1.5
+
+ARENA = 30
+PROMOTE_THRESHOLD = 0.55
